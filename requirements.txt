@@ -7,7 +7,7 @@ mdurl==0.1.2
 packaging==23.1
 pluggy==1.2.0
 Pygments==2.15.1
-pytest==7.4.0
+pytest==9.0.3
 rich==13.4.2
 shellingham==1.5.0.post1
 typer==0.9.0
